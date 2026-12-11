@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-12-11 EEA, Switzerland &amp; Nordics LLM API Audit: Claude Duet Exclusion &amp; 775-Relay Survival (EUR/CHF/SEK)</title>
+  <meta name="description" content="Independent 2026-12-11 audit for EEA, Switzerland (CH), Austria (AT), Germany (DE) &amp; Nordic (SE) engineering teams excluded from Claude Duet: 775 relays probed, 46.5% online, GDPR eu-central-1 / eu-north-1 fallback &amp; EUR/CHF/SEK pricing.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://jvlangai.com/alive">
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/">
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/en.html">
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/eea-nordic-dach.html">
+  <link rel="alternate" hreflang="sv" href="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/eea-nordic-dach.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="EEA, Switzerland &amp; Nordics LLM API Audit (EUR / CHF / SEK) · 2026-12-11">
+  <meta property="og:description" content="Claude Duet excluded EEA, UK &amp; Switzerland on Dec 10. Our live probe of 775 LLM relays shows 46.5% survival and 10.8x Opus 5 spreads—here is the GDPR dual-track playbook.">
+  <meta property="og:image" content="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/discover-1200x630.svg">
+  <style>
+:root{--bg:#0b1220;--card:#111c33;--line:#1f2f4d;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--green:#34d399;--red:#fb7185;--warn:#fbbf24}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.nav a{color:var(--accent);text-decoration:none;font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px}
+.nav a.active{background:#0ea5e922;border-color:var(--accent);font-weight:700}
+h1{font-size:28px;line-height:1.25;margin:0 0 12px;color:#fff}
+h2{font-size:20px;margin:28px 0 12px;color:#fff;border-left:4px solid var(--accent);padding-left:10px}
+.lead{background:#0f223d;border:1px solid #1d4ed8;border-radius:12px;padding:16px 18px;font-size:15.5px;color:#f8fafc;margin:14px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:26px;margin-top:4px}
+.green{color:var(--green)}.red{color:var(--red)}.warn{color:var(--warn)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#162442;color:#cbd5e1;font-weight:700}
+tr:last-child td{border-bottom:0}
+.cta-box{background:linear-gradient(135deg,#0f2942,#102a24);border:1px solid #34d399;border-radius:14px;padding:18px;margin:24px 0}
+.btn{display:inline-block;background:#0ea5e9;color:#06121e!important;font-weight:800;padding:10px 16px;border-radius:9px;text-decoration:none;margin:6px 10px 6px 0}
+.btn.sec{background:#1e293b;color:#e2e8f0!important;border:1px solid #334155}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer;color:#fff}
+.steps li{margin:8px 0}
+.hero-img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:14px 0}
+.footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.footer a{color:var(--accent);text-decoration:none;margin-right:12px}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Dataset","name":"2026-12-11 EEA, DACH & Nordics LLM API Relay Survival & GDPR Fallback Benchmark","description":"Live 2026-12-11 telemetry of 775 LLM API relays (360 online / 46.5%, 413 offline alerts) tailored for European (EEA), Swiss (CHF), Austrian (EUR), German (EUR) & Swedish/Nordic (SEK) developer teams after the Dec 10 Claude Duet regional exclusion.","url":"https://jvlangai.com/alive","dateModified":"2026-12-11","spatialCoverage":["EEA","Switzerland","Germany","Austria","Sweden","Nordics"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why are EEA, Switzerland and Nordic startups affected by Anthropic Claude Duet (2026-12-10)?","acceptedAnswer":{"@type":"Answer","text":"Anthropic opened Claude Duet to 150+ countries on Dec 10, 2026, but explicitly excluded the EEA, UK, and Switzerland, forcing European engineering teams to combine GDPR cloud endpoints (Frankfurt eu-central-1 / Stockholm eu-north-1) with verified backup API relays."}},{"@type":"Question","name":"Wie hoch ist die Überlebensrate von Drittanbieter-LLM-API-Relays am 11.12.2026?","acceptedAnswer":{"@type":"Answer","text":"Von 775 täglich automatisch geprüften LLM-API-Relays sind am 11.12.2026 nur 360 online (46,5 %), während 413 Anbieter >=3 Tage Ausfallwarnungen zeigen. Prüfen Sie vor jeder Aufladung den Live-Status auf jvlangai.com/alive."}},{"@type":"Question","name":"What hidden fees hit European developers using US aggregators like OpenRouter?","acceptedAnswer":{"@type":"Answer","text":"Beyond 5.5% payment processing fees and EU VAT / FX markups in EUR, CHF or SEK, unverified relays hide up to 10.8x Claude Opus 5 output price spreads and 5.5x intra-site group disparities."}},{"@type":"Question","name":"Which GDPR-compliant regions offer the lowest latency for DACH and Nordic teams?","acceptedAnswer":{"@type":"Answer","text":"DACH (Zurich/Vienna/Berlin) teams achieve lowest TTFT via AWS Bedrock eu-central-1 (Frankfurt) or Vertex AI europe-west3; Swedish and Nordic teams benefit from AWS eu-north-1 (Stockholm) paired with a daily-verified backup relay."}},{"@type":"Question","name":"How can European teams verify relay uptime before funding an API balance?","acceptedAnswer":{"@type":"Answer","text":"Check the daily live green-light status at https://jvlangai.com/alive or run our zero-dependency CLI/MCP tool (npx github:2EU55/jvlang-relay-cli) before committing budget."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <div><strong>Jvlang AI · EEA / DACH / Nordics (EUR · CHF · SEK)</strong></div>
+    <div>
+      <a href="./">中文</a>
+      <a href="./en.html">Global EN</a>
+      <a class="active" href="./eea-nordic-dach.html">EEA / DACH / Nordics</a>
+      <a href="https://jvlangai.com/alive?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20">Live Monitor ↗</a>
+    </div>
+  </div>
+
+  <h1>EEA, Switzerland (CH) &amp; Nordics (SE) LLM API Audit: Post-Claude-Duet GDPR Fallback &amp; 775-Relay Survival (2026-12-11)</h1>
+  <div class="lead">
+    <strong>Executive Summary (2026-12-11 · EN / DE / SV):</strong> Following Anthropic's Dec 10 <strong>Claude Duet exclusion of the EEA, UK &amp; Switzerland</strong> (and the Dec 14 <code>claude.ai/design</code> shutdown), our automated probe of <strong>775 LLM API relays</strong> reveals only <strong>360 online (46.5%)</strong>, 413 offline alerts, and <strong>10.8x</strong> Opus 5 price spreads. Because relays fail or change multipliers daily, always verify live green status at <a href="https://jvlangai.com/alive?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive</a> before funding balances.
+  </div>
+
+  <div class="lead" style="background:#142038;border-color:#334155">
+    <strong>DE / DACH Kurzfassung (Deutschland · Österreich · Schweiz):</strong> Nach dem Ausschluss von EWR und Schweiz bei Claude Duet (10.12.2026) zeigt unser automatisierter Live-Check von <strong>775 LLM-API-Relays</strong>: nur <strong>360 aktiv (46,5 %)</strong>, 413 Ausfallwarnungen (&gt;=3 Tage), bis zu <strong>10,8x</strong> Preisspanne bei Claude Opus 5. Empfehlung: DSGVO-Primärspur (Frankfurt <code>eu-central-1</code> / Zürich) + tagesaktuell geprüfter Reserve-Relay via <a href="https://jvlangai.com/alive?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive</a>.<br>
+    <strong>SV / Norden Sammanfattning (Sverige · Norden):</strong> När Claude Duet exkluderar EES och Schweiz (10 dec 2026) visar vår dagliga mätning av <strong>775 API-reläer</strong> att endast <strong>360 (46,5 %)</strong> är online. Kombinera GDPR-säker <code>eu-north-1</code> (Stockholm) med verifierad reserv via <a href="https://jvlangai.com/alive?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive</a>.
+  </div>
+
+  <img class="hero-img" src="./discover-1200x630.svg" width="1200" height="630" alt="EEA DACH Nordics LLM API Audit 2026-12-11">
+
+  <h2>1. Regional Cost &amp; Compliance Comparison (EUR · CHF · SEK)</h2>
+  <table>
+    <thead><tr><th>Region &amp; Currency</th><th>GDPR Primary Track</th><th>Typical Monthly Dev Budget (Equiv.)</th><th>Key Risk After Dec 10-15</th><th>Verified Backup</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Germany / Austria (DE/AT · EUR)</strong></td><td>AWS Bedrock <code>eu-central-1</code> (Frankfurt) / Vertex <code>europe-west3</code></td><td>€95 – €240 / dev / mo</td><td>Claude Duet EEA exclusion + EU VAT &amp; 5.5% aggregator FX fee</td><td><a href="https://jvlangai.com/best/claude-api?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">241 Stable Claude Relays ↗</a></td></tr>
+      <tr><td><strong>Switzerland (CH · CHF)</strong></td><td>Bedrock Frankfurt / Swiss-compliant zero-retention enterprise gateway</td><td>CHF 90 – CHF 225 / dev / mo</td><td>Non-EU yet still excluded from Claude Duet; FADP/DSG data residency</td><td><a href="https://jvlangai.com/alive?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">Daily Uptime Monitor ↗</a></td></tr>
+      <tr><td><strong>Sweden / Nordics (SE · SEK / EUR)</strong></td><td>AWS Bedrock <code>eu-north-1</code> (Stockholm) + EU inference profiles</td><td>1,050 – 2,650 SEK / dev / mo</td><td>12/11 OpenAI GPT-5/o3 sunset 404s + 12/15 Gemini 4 pricing shift</td><td><a href="https://jvlangai.com/best/codex-api?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">Stable Codex / GPT Relays ↗</a></td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. Four-Step GDPR &amp; Anti-Outage Playbook for European Engineering Teams</h2>
+  <ol class="steps">
+    <li><strong>Route regulated production traffic through EU/Swiss-compliant cloud endpoints:</strong> Use Frankfurt (<code>eu-central-1</code>) or Stockholm (<code>eu-north-1</code>) as Track 1 to satisfy GDPR/FADP while bypassing consumer waitlist exclusions.</li>
+    <li><strong>Audit any secondary API relay against live telemetry before funding:</strong> Over half (53.5%) of tracked relays have failed or triggered >=3-day outage alerts; check <a href="https://jvlangai.com/alive?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive</a> first.</li>
+    <li><strong>Eliminate hidden FX, VAT &amp; Prompt Cache markups:</strong> Verify whether a relay passes through Anthropic's 10% cache-read rate instead of inflating it to 30% or hiding 5.5x intra-site group spreads.</li>
+    <li><strong>Integrate read-only uptime checks directly into CI/IDE:</strong> Run <code>npx github:2EU55/jvlang-relay-cli check &lt;domain&gt;</code> or subscribe to <a href="https://jvlangai.com/feed.xml" style="color:#38bdf8">jvlangai.com/feed.xml</a> for daily outage alerts.</li>
+  </ol>
+
+  <h2>3. Live Top 10 Stable Relays Preview (2026-12-11)</h2>
+  <table>
+    <thead><tr><th>Rank</th><th>Provider</th><th>Public Quotes</th><th>Today's Probe</th><th>Audit</th></tr></thead>
+    <tbody><tr><td>#1</td><td><strong>KFC V50 API</strong><br><small style="color:#94a3b8">kfcv50.link</small></td><td>7,355</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/kfcv50-link?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/kfcv50-link" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#2</td><td><strong>数标标API</strong><br><small style="color:#94a3b8">api.ai-gaochao.cn</small></td><td>3,998</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/api-ai-gaochao-cn?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/api-ai-gaochao-cn" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#3</td><td><strong>Apilio</strong><br><small style="color:#94a3b8">api.apilio.ai</small></td><td>3,008</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/api-apilio-ai?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/api-apilio-ai" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#4</td><td><strong>comfly</strong><br><small style="color:#94a3b8">ai.comfly.org</small></td><td>2,962</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/ai-comfly-org?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/ai-comfly-org" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#5</td><td><strong>Zhenzhen's WorkShop</strong><br><small style="color:#94a3b8">ai.t8star.org</small></td><td>2,962</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/ai-t8star-org?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/ai-t8star-org" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#6</td><td><strong>芯算AI</strong><br><small style="color:#94a3b8">xinsuanai.com</small></td><td>2,521</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/xinsuanai-com?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/xinsuanai-com" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#7</td><td><strong>Yun API</strong><br><small style="color:#94a3b8">api.zyai.online</small></td><td>2,484</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/api-zyai-online?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/api-zyai-online" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#8</td><td><strong>中转货源API</strong><br><small style="color:#94a3b8">go.sbgpt.site</small></td><td>2,344</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/go-sbgpt-site?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/go-sbgpt-site" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#9</td><td><strong>Xi-Api</strong><br><small style="color:#94a3b8">api.xi-ai.cn</small></td><td>2,213</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/api-xi-ai-cn?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/api-xi-ai-cn" style="color:#94a3b8">Audit</a></td></tr>
+<tr><td>#10</td><td><strong>PoloAPI</strong><br><small style="color:#94a3b8">poloai.top</small></td><td>2,211</td><td><span class="green">Online</span></td><td><a href="https://jvlangai.com/go/poloai-top?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">Verify Pricing ↗</a> · <a href="https://jvlangai.com/station/poloai-top" style="color:#94a3b8">Audit</a></td></tr></tbody>
+  </table>
+
+  <div class="cta-box">
+    <div style="font-size:17px;font-weight:800;color:#fff;margin-bottom:8px">Open Telemetry for European Tech Journalists &amp; Engineering Leads</div>
+    <div>Full live search across 775 monitored relays, half-veiled JSON snapshots, and daily RSS alerts—zero login required:</div>
+    <div style="margin-top:10px">
+      <a class="btn" href="https://jvlangai.com/alive?utm_source=eea_nordic_dach&utm_medium=referral&utm_campaign=g1030-20">Verify 775 Relays Live on jvlangai.com/alive ↗</a>
+      <a class="btn sec" href="./data/snapshot-2026-12-11.json">Open 2026-12-11 JSON Snapshot ↗</a>
+      <a class="btn sec" href="https://jvlangai.com/feed.xml">Subscribe RSS 2.0 ↗</a>
+    </div>
+  </div>
+
+  <h2>4. European Developer FAQ (EN / DE)</h2>
+  <details class="faq" open><summary>1. Why are EEA, Switzerland and Nordic teams excluded from Claude Duet (2026-12-10)?</summary><p>Anthropic's Dec 10 rollout to 150+ countries explicitly excluded the EEA, UK, and Switzerland due to regional regulatory review, prompting teams to deploy GDPR cloud APIs plus verified backup relays.</p></details>
+  <details class="faq"><summary>2. Wie zuverlässig sind Drittanbieter-API-Relays für DACH-Entwicklerteams?</summary><p>Laut unserem automatisierten Scan vom 11.12.2026 sind nur 360 von 775 Relays stabil online (46,5 %). Laden Sie niemals große Beträge vorab auf, ohne zuvor den grünen Live-Status auf jvlangai.com/alive zu prüfen.</p></details>
+  <details class="faq"><summary>3. Does this repository expose raw proprietary data or require login?</summary><p>No login is required. We publish an aggregate benchmark snapshot and Top 10 preview here; live filtering across all 360 active relays is maintained daily at jvlangai.com/alive.</p></details>
+  <details class="faq"><summary>4. How does the Dec 14 claude.ai/design shutdown impact European teams?</summary><p>Teams must export artifacts before Dec 14, 2026 and migrate automated UI/code pipelines to API-backed workflows (Bedrock / Vertex / verified Claude relays).</p></details>
+  <details class="faq"><summary>5. Can European startups use the open CLI/MCP server to monitor relay outages?</summary><p>Yes—our zero-dependency read-only CLI and MCP server (<a href="https://github.com/2EU55/jvlang-relay-cli" style="color:#38bdf8">2EU55/jvlang-relay-cli</a>) queries live uptime telemetry without uploading any user API keys.</p></details>
+
+  
+<div class="footer">
+  <div><strong>Jvlang AI Open Benchmark Matrix (6 Live Mirrors):</strong></div>
+  <div style="margin-top:6px">
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/">存活监控主站</a>
+    <a href="https://2eu55.github.io/claude-code-codex-api-relay-guide/">客户端排错指南</a>
+    <a href="https://2eu55.github.io/llm-api-pricing-vs-coding-plan/">三轨成本对比</a>
+    <a href="https://2eu55.github.io/claude-code-anti-nerf-and-relay-audit/">防降智与5h限流审计</a>
+    <a href="https://2eu55.github.io/jvlang-relay-cli/">CLI &amp; MCP Server</a>
+    <a href="https://jvlangai.com/feed.xml">主站 RSS 2.0</a>
+  </div>
+  <div style="margin-top:8px">Data Date: 2026-12-11 · Canonical Authority: <a href="https://jvlangai.com/guides/claude-code-coding-plan">jvlangai.com/guides/claude-code-coding-plan</a> · <a href="https://jvlangai.com/alive">jvlangai.com/alive</a></div>
+</div>
+</div>
+</body>
+</html>

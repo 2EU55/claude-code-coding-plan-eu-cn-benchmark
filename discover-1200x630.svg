@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="20" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <rect x="48" y="42" width="1104" height="8" rx="4" fill="url(#accent)"/>
+  <text x="86" y="106" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">JVLANG AI LIVE BENCHMARK · 2026-12-11 · CN &amp; EEA (EU / CH / NORDICS)</text>
+  <text x="86" y="164" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800">Coding Plan vs 775 LLM API Relays Audit</text>
+  <text x="86" y="206" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="24">Dual-Track Architecture: Compliance Cloud + Verified Relays (Claude Duet EEA/CH Excluded)</text>
+
+  <rect x="86" y="246" width="244" height="150" rx="14" fill="#111c33" stroke="#1e3a5f"/>
+  <text x="108" y="286" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="18">Monitored Relays</text>
+  <text x="108" y="344" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">775</text>
+  <text x="108" y="378" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Daily automated probe</text>
+
+  <rect x="350" y="246" width="244" height="150" rx="14" fill="#0f2922" stroke="#10b981"/>
+  <text x="372" y="286" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="18">Online Stable</text>
+  <text x="372" y="344" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">360 (46.5%)</text>
+  <text x="372" y="378" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="16">241 Stable Claude Relays</text>
+
+  <rect x="614" y="246" width="244" height="150" rx="14" fill="#2c1419" stroke="#f43f5e"/>
+  <text x="636" y="286" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="18">Offline Alert (&gt;=3d)</text>
+  <text x="636" y="344" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">413</text>
+  <text x="636" y="378" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="16">+2 Newly Offline This Week</text>
+
+  <rect x="878" y="246" width="236" height="150" rx="14" fill="#1e1b4b" stroke="#818cf8"/>
+  <text x="900" y="286" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="18">Opus 5 Price Spread</text>
+  <text x="900" y="344" fill="#a5b4fc" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">10.8x</text>
+  <text x="900" y="378" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="16">Intra-site Sonnet 4.6: 5.5x</text>
+
+  <rect x="86" y="424" width="1028" height="92" rx="14" fill="#0b172a" stroke="#334155"/>
+  <text x="112" y="462" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">CN Track: Aliyun Bailian Coding Plan + 360 Green Relays + /gpt-recharge</text>
+  <text x="112" y="496" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="20">EEA / CH / Nordics: GDPR Bedrock (eu-central-1 / eu-north-1) + Verified Backup Relays (EUR / CHF / SEK)</text>
+
+  <text x="86" y="558" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Verify live green status before topping up: https://jvlangai.com/guides/claude-code-coding-plan</text>
+</svg>

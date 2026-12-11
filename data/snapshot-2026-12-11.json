@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-11",
+  "source": "https://jvlangai.com/alive",
+  "codingPlanGuide": "https://jvlangai.com/guides/claude-code-coding-plan",
+  "feed": "https://jvlangai.com/feed.xml",
+  "summary": {
+    "monitoredRelays": 775,
+    "onlineStable": 360,
+    "survivalRatePct": 46.5,
+    "newlyOfflineThisWeek": 2,
+    "consecutiveOfflineAlert": 413,
+    "stableClaudeRelays": 241,
+    "stableClaudeQuotes": 16838,
+    "claudeOpus5MaxPriceSpreadX": 10.8,
+    "claudeSonnet46IntraSiteSpreadX": 5.5
+  },
+  "newlyOfflineSample": [
+    "清风阁API (api.996444.cn)",
+    "LinkAPI (linkapi.ai)"
+  ],
+  "complianceCloudFallback": {
+    "cnPrimary": {
+      "name": "Aliyun Bailian Token Plan (阿里云百炼 Coding Plan)",
+      "url": "https://jvlangai.com/go/aliyun-coding-plan?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20",
+      "invoice": true,
+      "note": "国内合规大厂保底，支持支付宝/企业发票，防中转站跑路与官方封号"
+    },
+    "euPrimary": {
+      "name": "AWS Bedrock eu-central-1 / eu-north-1 & Vertex AI europe-west3",
+      "note": "GDPR compliant primary track for EEA & Switzerland teams excluded from Claude Duet (2026-12-10)"
+    }
+  },
+  "top10StablePreview": [
+    {
+      "name": "KFC V50 API",
+      "host": "kfcv50.link",
+      "quotes": 7355,
+      "detail": "https://jvlangai.com/station/kfcv50-link"
+    },
+    {
+      "name": "数标标API",
+      "host": "api.ai-gaochao.cn",
+      "quotes": 3998,
+      "detail": "https://jvlangai.com/station/api-ai-gaochao-cn"
+    },
+    {
+      "name": "Apilio",
+      "host": "api.apilio.ai",
+      "quotes": 3008,
+      "detail": "https://jvlangai.com/station/api-apilio-ai"
+    },
+    {
+      "name": "comfly",
+      "host": "ai.comfly.org",
+      "quotes": 2962,
+      "detail": "https://jvlangai.com/station/ai-comfly-org"
+    },
+    {
+      "name": "Zhenzhen's WorkShop",
+      "host": "ai.t8star.org",
+      "quotes": 2962,
+      "detail": "https://jvlangai.com/station/ai-t8star-org"
+    },
+    {
+      "name": "芯算AI",
+      "host": "xinsuanai.com",
+      "quotes": 2521,
+      "detail": "https://jvlangai.com/station/xinsuanai-com"
+    },
+    {
+      "name": "Yun API",
+      "host": "api.zyai.online",
+      "quotes": 2484,
+      "detail": "https://jvlangai.com/station/api-zyai-online"
+    },
+    {
+      "name": "中转货源API",
+      "host": "go.sbgpt.site",
+      "quotes": 2344,
+      "detail": "https://jvlangai.com/station/go-sbgpt-site"
+    },
+    {
+      "name": "Xi-Api",
+      "host": "api.xi-ai.cn",
+      "quotes": 2213,
+      "detail": "https://jvlangai.com/station/api-xi-ai-cn"
+    },
+    {
+      "name": "PoloAPI",
+      "host": "poloai.top",
+      "quotes": 2211,
+      "detail": "https://jvlangai.com/station/poloai-top"
+    }
+  ],
+  "notice": "Half-veiled summary only. Relays go offline or change multipliers daily; verify live green status at https://jvlangai.com/alive before topping up."
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-12-11 Claude Code 合规云大厂 Coding Plan vs 775 家 API 中转站红白双轨实测 | 巨浪 AI</title>
+  <meta name="description" content="2026-12-11 实测 775 家 AI API 中转站仅 360 家在线（46.5%）、413 家连续失联预警，Claude Opus 5 价差达 10.8 倍。拆解阿里云百炼 Token Plan 合规保底 + 稳定中转站 + 成品号红白双轨防封架构。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://jvlangai.com/guides/claude-code-coding-plan">
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/">
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/en.html">
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/eea-nordic-dach.html">
+  <link rel="alternate" hreflang="sv" href="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/eea-nordic-dach.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-12-11 Claude Code 合规云大厂 Coding Plan vs 775 家 API 中转站红白双轨实测">
+  <meta property="og:description" content="775 家监测仅 46.5% 在线、413 家失联预警。阿里云百炼 Coding Plan + 稳定中转站 + 成品号三轨真实成本对比。">
+  <meta property="og:image" content="https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/discover-1200x630.svg">
+  <style>
+:root{--bg:#0b1220;--card:#111c33;--line:#1f2f4d;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--green:#34d399;--red:#fb7185;--warn:#fbbf24}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.nav a{color:var(--accent);text-decoration:none;font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px}
+.nav a.active{background:#0ea5e922;border-color:var(--accent);font-weight:700}
+h1{font-size:28px;line-height:1.25;margin:0 0 12px;color:#fff}
+h2{font-size:20px;margin:28px 0 12px;color:#fff;border-left:4px solid var(--accent);padding-left:10px}
+.lead{background:#0f223d;border:1px solid #1d4ed8;border-radius:12px;padding:16px 18px;font-size:15.5px;color:#f8fafc;margin:14px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:26px;margin-top:4px}
+.green{color:var(--green)}.red{color:var(--red)}.warn{color:var(--warn)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#162442;color:#cbd5e1;font-weight:700}
+tr:last-child td{border-bottom:0}
+.cta-box{background:linear-gradient(135deg,#0f2942,#102a24);border:1px solid #34d399;border-radius:14px;padding:18px;margin:24px 0}
+.btn{display:inline-block;background:#0ea5e9;color:#06121e!important;font-weight:800;padding:10px 16px;border-radius:9px;text-decoration:none;margin:6px 10px 6px 0}
+.btn.sec{background:#1e293b;color:#e2e8f0!important;border:1px solid #334155}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer;color:#fff}
+.steps li{margin:8px 0}
+.hero-img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:14px 0}
+.footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.footer a{color:var(--accent);text-decoration:none;margin-right:12px}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Dataset","name":"2026-12-11 Claude Code Coding Plan vs 775 LLM API Relays Dual-Track Benchmark","description":"每日自动探测 775 家 AI API 中转站存活率（360 家在线 46.5%、413 家连续失联预警）并与国内合规云大厂 Coding Plan（阿里云百炼/火山方舟/智谱）横向对比。","url":"https://jvlangai.com/guides/claude-code-coding-plan","dateModified":"2026-12-11","creator":{"@type":"Organization","name":"Jvlang AI (巨浪 AI)","url":"https://jvlangai.com"}},{"@type":"ImageObject","url":"https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/discover-1200x630.svg","width":1200,"height":630},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Claude Code 选阿里云百炼 Coding Plan 还是第三方 API 中转站更省钱？","acceptedAnswer":{"@type":"Answer","text":"重度写代码且要求零封号/开发票的团队，推荐用阿里云百炼 Token Plan 做合规主线路；需要原生 Claude Opus 5 / Sonnet 4.6 且按量付费时，搭配 1 家在 jvlangai.com/alive 连续在线绿灯的低倍率中转站做备线路。"}},{"@type":"Question","name":"为什么 2026 年 12 月有 413 家中转站处于连续失联预警？","acceptedAnswer":{"@type":"Answer","text":"受 12/10 Anthropic Claude Duet 区域收紧、12/11 OpenAI 下线旧版 GPT-5/o3 以及上游封号池清查影响，大量低价野路子个人站资金链断裂或关停，当前 775 家监测中仅 360 家（46.5%）保持稳定在线。"}},{"@type":"Question","name":"中转站同一模型最高差价为什么能达到 10.8 倍？","acceptedAnswer":{"@type":"Answer","text":"2026-12-11 实测 Claude Opus 5 输出端全网价差达 10.8 倍，Sonnet 4.6 同站 5 档分组暗差达 5.5 倍，根源在于充值汇率（1:1 至 1:7.2）与分组倍率叠加，以及部分站点将 Prompt Cache 缓存折算由 10% 暗改为 30%。"}},{"@type":"Question","name":"Anthropic 12/10 开放 Claude Duet 排除中国大陆后怎么无缝替代？","acceptedAnswer":{"@type":"Answer","text":"不要把全部余额押注单一渠道：建议采用「阿里云百炼 Coding Plan 保底 + 241 家实测稳定 Claude API 中转站切换 + /gpt-recharge 成品号按月封顶」三轨组合。"}},{"@type":"Question","name":"为什么充值前必须回 jvlangai.com/alive 核验当日状态？","acceptedAnswer":{"@type":"Answer","text":"本周已有清风阁API、LinkAPI 等站点突发失联，静态排行榜可能滞后；每次充值前 10 秒访问 https://jvlangai.com/alive 核验当日绿灯与近期失联记录，可大幅降低踩雷跑路风险。"}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <div><strong>巨浪 AI · 2026-12-11 双轨实测</strong></div>
+    <div>
+      <a class="active" href="./">中文 · 红白双轨</a>
+      <a href="./en.html">Global EN</a>
+      <a href="./eea-nordic-dach.html">EEA Europe (DE / SV / EN)</a>
+      <a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20">主站完整专区 ↗</a>
+    </div>
+  </div>
+
+  <h1>2026-12-11 Claude Code 合规云大厂 Coding Plan vs 775 家 API 中转站红白双轨实测</h1>
+  <div class="lead">
+    <strong>45 字实测结论：</strong>2026-12-11 实测 775 家 AI API 中转站仅 <strong>360 家在线（46.5%）</strong>、413 家连续失联预警、Opus 5 价差达 <strong>10.8 倍</strong>；因每日均有站点失联或改汇率，充值前须在 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive</a> 核验今日在线绿灯。
+  </div>
+
+  <img class="hero-img" src="./discover-1200x630.svg" width="1200" height="630" alt="2026-12-11 Coding Plan vs 775 LLM API Relays Audit">
+
+  <div class="grid">
+    <div class="kpi">全库监测站点<b>775 家</b></div>
+    <div class="kpi">今日稳定在线<b class="green">360 家 (46.5%)</b></div>
+    <div class="kpi">连续 ≥3 天失联预警<b class="red">413 家</b></div>
+    <div class="kpi">稳定 Claude 站 / 报价<b class="warn">241 家 / 16,838 条</b></div>
+  </div>
+
+  <h2>一、红白双轨货架横向对比（合规云大厂 vs 稳定中转站 vs 成品号）</h2>
+  <table>
+    <thead>
+      <tr><th>方案轨道</th><th>代表渠道</th><th>支付与合规</th><th>风控与稳定性</th><th>适用场景与直达入口</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>合规云大厂主轨（保底首选）</strong></td>
+        <td>阿里云百炼 Token Plan / Coding Plan</td>
+        <td>支付宝/对公转账，正规增值税发票</td>
+        <td><span class="green">零封号、零跑路风险</span>，大厂 SLA 保障</td>
+        <td>企业团队、主力日用防断流 → <a href="https://jvlangai.com/go/aliyun-coding-plan?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#34d399;font-weight:700">阿里云百炼官方入口 ↗</a></td>
+      </tr>
+      <tr>
+        <td><strong>云大厂对比轨</strong></td>
+        <td>火山方舟 Coding Plan / 智谱开放平台</td>
+        <td>国内实名直付，可开企业发票</td>
+        <td><span class="green">合规稳定</span>，注意 5 小时滚动限流窗口</td>
+        <td>多云灾备与大模型长上下文对比 → <a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">查看 5h 限流对比表 ↗</a></td>
+      </tr>
+      <tr>
+        <td><strong>实测稳定中转站（原生多模型）</strong></td>
+        <td>241 家连续在线 Claude 站（360 家全库在线）</td>
+        <td>按量小额充值，无需海外信用卡</td>
+        <td><span class="warn">存在失联/改倍率波动</span>（413 家预警），需每日核验</td>
+        <td>刚需原生 Opus 5 / Sonnet 4.6 / GPT-5.5 → <a href="https://jvlangai.com/best/claude-api?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">稳定低价专区 ↗</a></td>
+      </tr>
+      <tr>
+        <td><strong>包月成品号（预算封顶）</strong></td>
+        <td>ChatGPT Plus / Claude Pro 成品号</td>
+        <td>固定月费，无需配 Base URL</td>
+        <td><span class="green">不按 Token 暴涨扣费</span>，省心免折腾</td>
+        <td>轻中度用户与高频对话 → <a href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" style="color:#fbbf24;font-weight:700">查看成品号套餐 ↗</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>二、四步搭建零断流「红白双轨」防封方案</h2>
+  <ol class="steps">
+    <li><strong>第一步先用合规云大厂兜底日常编码流量：</strong>将阿里云百炼 Token Plan 设为默认保底配置，避免单一中转站跑路或 12/10 Claude Duet 区域封锁导致项目停摆。</li>
+    <li><strong>第二步用每日探测绿灯筛选 1 家原生模型备站：</strong>在 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive</a> 核对连续在线记录，剔除本周新失联的清风阁API、LinkAPI 等异常节点。</li>
+    <li><strong>第三步核验同站分组倍率与 Prompt Cache 折扣：</strong>优先选择明确按 10% 缓存读取计费的稳定分组，避开同站最高 5.5 倍暗差与 30% 黑心缓存折算。</li>
+    <li><strong>第四步坚持 10~50 元小额首充 + CLI 3 秒自动探活：</strong>每次续费前运行 <code>npx github:2EU55/jvlang-relay-cli check &lt;domain&gt;</code> 或回主站查绿灯，绝不在野生站一次性囤积大额余额。</li>
+  </ol>
+
+  <h2>三、2026-12-11 全库稳定在线 Top 10 摘要（半遮面预览）</h2>
+  <table>
+    <thead><tr><th>排名</th><th>服务商与域名</th><th>公开报价数</th><th>今日探活</th><th>核价与详情</th></tr></thead>
+    <tbody><tr><td>#1</td><td><strong>KFC V50 API</strong><br><small style="color:#94a3b8">kfcv50.link</small></td><td>7,355 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/kfcv50-link?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/kfcv50-link" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#2</td><td><strong>数标标API</strong><br><small style="color:#94a3b8">api.ai-gaochao.cn</small></td><td>3,998 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/api-ai-gaochao-cn?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/api-ai-gaochao-cn" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#3</td><td><strong>Apilio</strong><br><small style="color:#94a3b8">api.apilio.ai</small></td><td>3,008 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/api-apilio-ai?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/api-apilio-ai" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#4</td><td><strong>comfly</strong><br><small style="color:#94a3b8">ai.comfly.org</small></td><td>2,962 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/ai-comfly-org?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/ai-comfly-org" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#5</td><td><strong>Zhenzhen's WorkShop</strong><br><small style="color:#94a3b8">ai.t8star.org</small></td><td>2,962 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/ai-t8star-org?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/ai-t8star-org" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#6</td><td><strong>芯算AI</strong><br><small style="color:#94a3b8">xinsuanai.com</small></td><td>2,521 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/xinsuanai-com?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/xinsuanai-com" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#7</td><td><strong>Yun API</strong><br><small style="color:#94a3b8">api.zyai.online</small></td><td>2,484 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/api-zyai-online?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/api-zyai-online" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#8</td><td><strong>中转货源API</strong><br><small style="color:#94a3b8">go.sbgpt.site</small></td><td>2,344 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/go-sbgpt-site?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/go-sbgpt-site" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#9</td><td><strong>Xi-Api</strong><br><small style="color:#94a3b8">api.xi-ai.cn</small></td><td>2,213 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/api-xi-ai-cn?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/api-xi-ai-cn" style="color:#94a3b8">详情</a></td></tr>
+<tr><td>#10</td><td><strong>PoloAPI</strong><br><small style="color:#94a3b8">poloai.top</small></td><td>2,211 条</td><td><span class="green">在线绿灯</span></td><td><a href="https://jvlangai.com/go/poloai-top?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20" rel="nofollow sponsored noopener" style="color:#38bdf8">直达核价 ↗</a> · <a href="https://jvlangai.com/station/poloai-top" style="color:#94a3b8">详情</a></td></tr></tbody>
+  </table>
+
+  <div class="cta-box">
+    <div style="font-size:17px;font-weight:800;color:#fff;margin-bottom:8px">充值前 10 秒核验今日绿灯 · 避开 413 家失联预警站点</div>
+    <div>完整 360 家实时在线筛选、阿里云百炼真现金 CPS 对比表与 413 家预警检索请访问巨浪 AI 主站：</div>
+    <div style="margin-top:10px">
+      <a class="btn" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20">打开合规云 Coding Plan 对比专区 ↗</a>
+      <a class="btn sec" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20">查询 775 家今日存活绿灯 ↗</a>
+      <a class="btn sec" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=referral&utm_campaign=g1030-20">查看包月成品号 ↗</a>
+    </div>
+  </div>
+
+  <h2>四、高频真买家问答（FAQ）</h2>
+  <details class="faq" open><summary>1. Claude Code 选阿里云百炼 Coding Plan 还是第三方中转站更划算？</summary><p>企业开发、需要正规发票或担心封号跑路的团队，首选阿里云百炼 Token Plan 做保底主轨；若强依赖原生 Claude Opus 5，则用小额按量方式搭配 1 家 jvlangai.com/alive 连续在线绿灯站即可。</p></details>
+  <details class="faq"><summary>2. 2026-12-11 为什么有 413 家中转站进入连续失联预警？</summary><p>受 12/10 Anthropic Claude Duet 排除中欧、12/11 OpenAI 下线旧版 GPT-5/o3 以及上游风控清查影响，大量个人拼车与低价池站停服，全库 775 家仅 360 家（46.5%）保持稳定响应。</p></details>
+  <details class="faq"><summary>3. 同一个 Claude 模型为什么不同中转站差价高达 10.8 倍？</summary><p>2026-12-11 实测 Claude Opus 5 输出端全网价差达 10.8 倍，Sonnet 4.6 同站 5 档分组差价达 5.5 倍，主要来自充值汇率、分组倍率与 Prompt Cache 缓存折算差异。</p></details>
+  <details class="faq"><summary>4. 为什么这里只展示 Top 10 而不提供全量 775 家裸表下载？</summary><p>为防止过时静态表格误导充值（本周已有清风阁API、LinkAPI 突发失联），我们坚持半遮面发布聚合摘要，实时 360 家在线检索与今日绿灯以 <a href="https://jvlangai.com/alive" style="color:#38bdf8">jvlangai.com/alive</a> 为准。</p></details>
+  <details class="faq"><summary>5. 站长如何申请免费收录或 ¥99/年官方认证标识？</summary><p>支持标准公开报价接口的站点可通过 <a href="https://jvlangai.com/submit" style="color:#38bdf8">jvlangai.com/submit</a> 免费提交收录，或前往 <a href="https://jvlangai.com/verify" style="color:#38bdf8">jvlangai.com/verify</a> 申请官方认证认领（付费不改报价与客观存活记录）。</p></details>
+
+  
+<div class="footer">
+  <div><strong>Jvlang AI Open Benchmark Matrix (6 Live Mirrors):</strong></div>
+  <div style="margin-top:6px">
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/">存活监控主站</a>
+    <a href="https://2eu55.github.io/claude-code-codex-api-relay-guide/">客户端排错指南</a>
+    <a href="https://2eu55.github.io/llm-api-pricing-vs-coding-plan/">三轨成本对比</a>
+    <a href="https://2eu55.github.io/claude-code-anti-nerf-and-relay-audit/">防降智与5h限流审计</a>
+    <a href="https://2eu55.github.io/jvlang-relay-cli/">CLI &amp; MCP Server</a>
+    <a href="https://jvlangai.com/feed.xml">主站 RSS 2.0</a>
+  </div>
+  <div style="margin-top:8px">Data Date: 2026-12-11 · Canonical Authority: <a href="https://jvlangai.com/guides/claude-code-coding-plan">jvlangai.com/guides/claude-code-coding-plan</a> · <a href="https://jvlangai.com/alive">jvlangai.com/alive</a></div>
+</div>
+</div>
+</body>
+</html>
