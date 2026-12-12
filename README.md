@@ -27,3 +27,11 @@
 - Half-veiled JSON Snapshot: [`data/snapshot-2026-12-11.json`](./data/snapshot-2026-12-11.json)
 - Zero-dependency CLI & Read-only MCP Server: [`2EU55/jvlang-relay-cli`](https://github.com/2EU55/jvlang-relay-cli)
 - Main RSS 2.0 Outage Feed: https://jvlangai.com/feed.xml
+
+<!-- JVLANG-LIVE-2026-12-12-W50-START -->
+## 2026-12-12 Live Cleaned Benchmark Sync (EEA 欧陆 (DE 19% MwSt / FR 20% TVA) + 中文双线 Claude Opus 5.5 & GPT-6.3 Astra 实测)
+
+- **Live Relay Health (2026-12-12)**: **356 / 776 relays online (45.9%)** after purging **3,487** outlier quotes (95,881 verified quotes live) → Check green uptime first: **[jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_medium=repo&utm_campaign=g1030-05)**
+- **Latest Flagships**: **GPT-6.3 Astra** (Official `$8/$40`, cleaned floor `$4/$20` → [Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github&utm_campaign=g1030-05)) | **Gemini 4 Argon** (72h sunset on Dec 15 → migrate to [Gemini 4 Neon `$3/$15`](https://jvlangai.com/models/gemini-4-neon?utm_source=github&utm_campaign=g1030-05)) | **Gemini 3.8 Flash** (20d to Jan 1 2x hike → [Decouple Guide](https://jvlangai.com/guides/gemini-3-8-flash-price-hike-claude-403-decouple?utm_source=github&utm_campaign=g1030-05))
+- **Zero-Backend Tools**: [FX & Multiplier Auditor](/tools/relay-rate-auditor) (`https://jvlangai.com/tools/relay-rate-auditor`) | Remote MCP: `https://jvlangai.com/mcp` | Turnkey 40 Plans: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05) (WeChat: `2EU5`)
+<!-- JVLANG-LIVE-2026-12-12-W50-END -->
