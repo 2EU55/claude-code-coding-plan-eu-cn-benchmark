@@ -1,5 +1,9 @@
 # Claude Code Coding Plan vs 775 LLM API Relays Benchmark (CN & EEA / DACH / Nordics · 2026-12-11)
 
+<!-- JVLANG_W54_SYNC -->
+> **2026-12-12 Live Telemetry (776 Relays · 356 Online 45.9%)**: [GPT-6.3 Astra ($8/$40) Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_readme&utm_campaign=g1030-14) · [Gemini 4 Argon 12/15 Sunset Alternatives](https://jvlangai.com/models/gemini-4-neon?utm_source=github_readme&utm_campaign=g1030-14) · [26.9KB Zero-Upload Anti-Nerf Detector](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_readme&utm_campaign=g1030-14) · [776-Relay Green-Light Board (/alive)](https://jvlangai.com/alive?utm_source=github_readme&utm_campaign=g1030-14)
+<!-- /JVLANG_W54_SYNC -->
+
 > **2026-12-11 Live Finding:** Automated daily probing of **775 LLM API relays** shows only **360 online (46.5%)**, **413 consecutive >=3-day offline alerts**, and up to **10.8x Claude Opus 5 output price spreads** (5.5x intra-site Sonnet 4.6 group gaps). Because relays go offline or change multipliers daily, always verify live green status at **[jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_medium=referral&utm_campaign=g1030-20)** before topping up.
 
 [![Live Pages ZH](https://img.shields.io/badge/Live%20Page-中文红白双轨-0ea5e9)](https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/)
